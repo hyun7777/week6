@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58fb52c6fe668ce449b8610ad019aa67, type: 3}
+  m_Name: Tower03Slow
+  m_EditorClassIdentifier: 
+  towerPrefab: {fileID: 3982474685485148349, guid: 58f09afb383d85447b5721ec510a7a40, type: 3}
+  followTowerPrefab: {fileID: 217494016673210789, guid: 9dc2de9a96db8814ca7ff52116897d4d, type: 3}
+  weapon:
+  - sprite: {fileID: 845037299552831766, guid: 048e3f80798cfe344903740f21b6dbdc, type: 3}
+    damge: 0
+    slow: 0.2
+    rate: 0
+    range: 2
+    cost: 400
+    sell: 200
+  - sprite: {fileID: -8696291685889675018, guid: f0b69be86ef66ee45b2867f3e0ab6420, type: 3}
+    damge: 0
+    slow: 0.3
+    rate: 0
+    range: 2
+    cost: 600
+    sell: 300
+  - sprite: {fileID: -2165958809783551220, guid: 96ebc0cf42079994cbc73568f468368e, type: 3}
+    damge: 0
+    slow: 0.4
+    rate: 0
+    range: 2
+    cost: 1000
+    sell: 500

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58fb52c6fe668ce449b8610ad019aa67, type: 3}
+  m_Name: Tower01Canno
+  m_EditorClassIdentifier: 
+  towerPrefab: {fileID: 2499998482123720081, guid: f42a4e4506dbf1e488636edfced9bd9e, type: 3}
+  followTowerPrefab: {fileID: 217494016673210789, guid: a713ec11cd065ff4e8cd1898f1931982, type: 3}
+  weapon:
+  - sprite: {fileID: -4796149540243613952, guid: 69ce815255aaabf438a04e58562f1951, type: 3}
+    damge: 1
+    rate: 0.5
+    range: 2
+    cost: 50
+    sell: 25
+  - sprite: {fileID: 7468203608338676739, guid: b0289cb1d444885439520452d6a678b4, type: 3}
+    damge: 1.5
+    rate: 0.4
+    range: 2.3
+    cost: 100
+    sell: 75
+  - sprite: {fileID: -6125201075937362705, guid: 2941eb8f20f081d4d9b94ef61b245aa9, type: 3}
+    damge: 2
+    rate: 0.3
+    range: 2.5
+    cost: 150
+    sell: 150

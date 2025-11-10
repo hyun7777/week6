@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58fb52c6fe668ce449b8610ad019aa67, type: 3}
+  m_Name: Tower02Laser
+  m_EditorClassIdentifier: 
+  towerPrefab: {fileID: 5053626046163253528, guid: a82b3ff99ebc959419056cdf9ef89d46, type: 3}
+  followTowerPrefab: {fileID: 217494016673210789, guid: edff7c61ea40e164b8195a192b90b865, type: 3}
+  weapon:
+  - sprite: {fileID: 7796708197996608584, guid: 44ee6d73a7d0ef44e8db2895a9f46770, type: 3}
+    damge: 1.5
+    rate: 0
+    range: 3
+    cost: 200
+    sell: 100
+  - sprite: {fileID: -8537912127998196683, guid: 32c647e044996b44ba74c118ba1fed36, type: 3}
+    damge: 3
+    rate: 0
+    range: 3
+    cost: 350
+    sell: 150
+  - sprite: {fileID: -9216170491025501586, guid: 9c182c132d1a9ef48b1b8c2383fab85a, type: 3}
+    damge: 5
+    rate: 0
+    range: 5
+    cost: 400
+    sell: 200
